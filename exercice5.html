@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Ma fiche de présentation</h1>
+    <p id="nomComplet">...</p>
+    <p id="age">...</p>
+    <p id="ville">...</p>
+    <p id="presentation">...</p>
+    <script>
+      let monPrenom = "Manal";  
+      let monNom = "EL YAMANI"
+      let monAge = 20;
+      let maVille = "Marrakech";
+      document.getElementById("nomComplet").innerHTML = "Nom Complet : " + monPrenom + " " + monNom ;
+      document.getElementById("age").innerHTML = "Age : " + monAge + "ans" ;
+      document.getElementById("ville").innerHTML = "Ville : " + maVille  ; 
+      document.getElementById("presentation").innerHTML = `Je m'appelle ${monPrenom} ${monNom}, j'ai ${monAge} ans et j'habite à ${maVille}.` ;
+      document.title = "Fiche de " + monPrenom;
+    </script>
+  </body>
+</html>
